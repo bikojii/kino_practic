@@ -1,0 +1,20 @@
+test_after_close (test_plan.TestPlan.test_after_close) ... ok
+test_bad_date (test_plan.TestPlan.test_bad_date) ... ok
+test_bad_finish (test_plan.TestPlan.test_bad_finish) ... ok
+test_containment (test_plan.TestPlan.test_containment) ... ok
+test_duplicate (test_plan.TestPlan.test_duplicate) ... ok
+test_forbidden_overlap (test_plan.TestPlan.test_forbidden_overlap) ... ok
+test_foreign_key (test_plan.TestPlan.test_foreign_key) ... ok
+test_format (test_plan.TestPlan.test_format) ... ok
+test_one_minute (test_plan.TestPlan.test_one_minute) ... ok
+test_open (test_plan.TestPlan.test_open) ... ok
+test_order_halls (test_plan.TestPlan.test_order_halls) ... ok
+test_priority (test_plan.TestPlan.test_priority) ... ok
+test_reference (test_plan.TestPlan.test_reference) ... ok
+test_summary (test_plan.TestPlan.test_summary) ... ok
+test_touch_both_sides (test_plan.TestPlan.test_touch_both_sides) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.196s
+
+OK

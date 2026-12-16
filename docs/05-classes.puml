@@ -1,0 +1,47 @@
+@startuml
+skinparam dpi 190
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam monochrome true
+skinparam classAttributeIconSize 0
+skinparam activityFontSize 16
+hide empty members
+class Planner {
+  +assign(Request) : String
+}
+interface HallPolicy {
+  +prefer(Hall, Hall) : boolean
+}
+class BestFit
+class Hall {
+  id, cinema, capacity
+  -schedule
+  +supports(format)
+  +fits(request)
+  +available(day, slot)
+  +reserve(day, slot)
+}
+class StereoHall {
+  +supports(format)
+}
+class Slot {
+  start, free
+  +overlaps(other)
+}
+class Request {
+  id, cinema, day
+  start, demand
+}
+class Film {
+  duration, format
+}
+Planner --> HallPolicy
+HallPolicy <|.. BestFit
+Planner "1" o-- "*" Hall
+Hall <|-- StereoHall
+Hall *-- "*" Slot
+Planner ..> Request
+Request --> Film
+@enduml

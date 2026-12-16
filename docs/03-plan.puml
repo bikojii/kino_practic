@@ -1,0 +1,28 @@
+@startuml
+skinparam dpi 190
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam monochrome true
+skinparam classAttributeIconSize 0
+skinparam activityFontSize 16
+start
+:Создать пустое расписание;
+while (Есть следующая заявка?) is (да)
+:Вычислить конец фильма\nи момент освобождения;
+if (Весь интервал в часах работы?) then (да)
+:Найти лучший зал;
+if (Найден свободный зал?) then (да)
+:Добавить интервал в расписание;
+:Записать OK, зал и время;
+else (нет)
+:Записать BUSY или UNSUITABLE;
+endif
+else (нет)
+:Записать HOURS;
+endif
+endwhile (нет)
+:Вернуть список решений;
+stop
+@enduml

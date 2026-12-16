@@ -1,0 +1,33 @@
+@startuml
+skinparam dpi 190
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam monochrome true
+skinparam classAttributeIconSize 0
+skinparam activityFontSize 16
+|Репертуарный отдел|
+start
+:Согласовать фильм, площадку,\nдату и условия показа;
+:Оценить спрос и расставить\nзаявки по приоритету;
+|Планировщик|
+:Проверить входные данные;
+while (Есть заявки?) is (да)
+:Подобрать зал на заданное время;
+if (Зал найден?) then (да)
+:Занять интервал\nс учётом уборки;
+else (нет)
+:Записать причину отказа;
+endif
+endwhile (нет)
+:Передать расписание\nи список отказов;
+|Администратор|
+if (Нужна корректировка?) then (да)
+:Вернуть список изменений\nдля нового расчёта;
+else (нет)
+:Утвердить афишу и передать\nданные в билетную систему;
+:Организовать показ\nи подготовку зала;
+endif
+stop
+@enduml
