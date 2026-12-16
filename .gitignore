@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.class
+*.db
+*.db-*
+*.sqlite*
+.idea/
+.vscode/
+.DS_Store
