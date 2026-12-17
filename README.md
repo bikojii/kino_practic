@@ -34,5 +34,4 @@ python -m unittest discover -s tests -v
 
 - `planner.py` — расчёт на Python.
 - `java/Main.java` — тот же алгоритм на Java. За выбор зала отвечает `BestFit`.
-- `docs/rules.md` — порядок обработки заявок и условия назначения.
 - `sql/schema.sql` — структура базы данных.
